@@ -17,10 +17,12 @@ h1 span{color:var(--hot)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 video{width:100%;aspect-ratio:9/16;background:#000;display:block}
+.wide{grid-column:span 2}.wide video{aspect-ratio:16/9}@media(max-width:620px){.wide{grid-column:auto}}
 .meta{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .n{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--hot);font-weight:700}
 h2{font-size:19px;line-height:1.25}
 .fmt{font-size:14px;color:var(--dim)}
+.cl{font-size:13px;color:var(--ink);opacity:.85;font-weight:600}
 .dl{margin-top:auto;padding-top:8px;font-size:14px}
 .dl a{color:var(--ink)}
 .how{margin-top:44px;border-top:1px solid var(--line);padding-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;color:var(--dim);font-size:15px}
@@ -29,34 +31,49 @@ h2{font-size:19px;line-height:1.25}
 </head>
 <body>
 <div class="wrap">
-<h1>AI product ads, <span>15–30 s</span>, 9:16</h1>
-<p class="lead">Five direct-response ads. The footage is all AI-generated, animated from the brands' own product photos so the product on screen matches the real one. Each was also delivered in 1:1. Sound on.</p>
+<h1>AI video ads, <span>15–30 s</span>, made end to end</h1>
+<p class="lead">Eight samples, all AI-generated. The product ads are animated from the brands' own product photos, so the product on screen matches the real one. In the story ads, generated people speak scripted lines. The 9:16 ads were also delivered in 1:1. Sound on.</p>
 
 <div class="grid">
 <div class="card"><video controls playsinline preload="none" poster="lenses.jpg" src="lenses.mp4"></video>
 <div class="meta"><div class="n">01 · Product demo</div><h2>“Watch these lenses”</h2>
 <p class="fmt">The glasses go from clear to dark on screen, then the three uses, then the offer. 23 s</p>
+<p class="cl">Made for our client BlueLume (photochromic glasses)</p>
 <p class="dl"><a href="lenses.mp4" download>Download MP4</a></p></div></div>
-
+<div class="card"><video controls playsinline preload="none" poster="lemon-bars.jpg" src="lemon-bars.mp4"></video>
+<div class="meta"><div class="n">02 · Story ad, dialogue</div><h2>“Watch her hand”</h2>
+<p class="fmt">Two friends and a plate of lemon bars. Scripted lines spoken with lip-sync, ending on a cliffhanger that sends viewers to the landing page. 18 s</p>
+<p class="cl">Made for our US GLP-1 client</p>
+<p class="dl"><a href="lemon-bars.mp4" download>Download MP4</a></p></div></div>
 <div class="card"><video controls playsinline preload="none" poster="dragon-hook.jpg" src="dragon-hook.mp4"></video>
-<div class="meta"><div class="n">02 · Reaction hook</div><h2>“Is that dragon breathing fire?!”</h2>
+<div class="meta"><div class="n">03 · Reaction hook</div><h2>“Is that dragon breathing fire?!”</h2>
 <p class="fmt">A night reveal in the first second, a UGC-style reaction, then day vs night, the features and a price end card. 29 s</p>
+<p class="cl">Made for our client’s solar dragon garden light</p>
 <p class="dl"><a href="dragon-hook.mp4" download>Download MP4</a></p></div></div>
-
 <div class="card"><video controls playsinline preload="none" poster="story.jpg" src="story.mp4"></video>
-<div class="meta"><div class="n">03 · Story ad</div><h2>“Her handwriting”</h2>
+<div class="meta"><div class="n">04 · Story ad</div><h2>“Her handwriting”</h2>
 <p class="fmt">An emotional story, with the product as the payoff: he reads his late wife's letters on their bench. 26 s</p>
+<p class="cl">Made for our client BlueLume (photochromic glasses)</p>
 <p class="dl"><a href="story.mp4" download>Download MP4</a></p></div></div>
-
+<div class="card"><video controls playsinline preload="none" poster="husband.jpg" src="husband.mp4"></video>
+<div class="meta"><div class="n">05 · UGC confession</div><h2>“Husbands notice everything”</h2>
+<p class="fmt">A husband's car selfie, then the dinner where she tells him “I've never been better.” Spoken dialogue in two scenes. 23 s</p>
+<p class="cl">Made for our US GLP-1 client</p>
+<p class="dl"><a href="husband.mp4" download>Download MP4</a></p></div></div>
 <div class="card"><video controls playsinline preload="none" poster="three-reasons.jpg" src="three-reasons.mp4"></video>
-<div class="meta"><div class="n">04 · Listicle</div><h2>“3 reasons your garden needs this”</h2>
+<div class="meta"><div class="n">06 · Listicle</div><h2>“3 reasons your garden needs this”</h2>
 <p class="fmt">Three numbered reasons and a bonus offer. Built for cold traffic. 22 s</p>
+<p class="cl">Made for our client’s solar dragon garden light</p>
 <p class="dl"><a href="three-reasons.mp4" download>Download MP4</a></p></div></div>
-
 <div class="card"><video controls playsinline preload="none" poster="day-night.jpg" src="day-night.mp4"></video>
-<div class="meta"><div class="n">05 · Comparison</div><h2>“Same dragon. Same garden.”</h2>
+<div class="meta"><div class="n">07 · Comparison</div><h2>“Same dragon. Same garden.”</h2>
 <p class="fmt">A split screen with day on top and night below, so the product's change is the whole ad. 22 s</p>
+<p class="cl">Made for our client’s solar dragon garden light</p>
 <p class="dl"><a href="day-night.mp4" download>Download MP4</a></p></div></div>
+<div class="card wide"><video controls playsinline preload="none" poster="candle.jpg" src="candle.mp4"></video>
+<div class="meta"><div class="n">08 · Product film, 16:9</div><h2>Pour, set, light</h2>
+<p class="fmt">One continuous shot: wax pours into the jar, sets, and the wick is lit. Made as a scroll-driven website background, so there's no sound. 20 s</p>
+<p class="dl"><a href="candle.mp4" download>Download MP4</a></p></div></div>
 </div>
 
 <div class="how">
